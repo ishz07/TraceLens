@@ -1,0 +1,54 @@
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  min-width: 320px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.url-box{
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.url-box input{
+  background: transparent;
+  padding: 5px;
+  color: white;
+}
+
+.url-box button{
+  background-color: rgba(0, 0, 255, 0.673);
+  border-radius: 5px;
+  padding: 7px;
+}
+
+.main-results h3,
+.main-results p,
+.main-results h4 {
+  color: red;
+}
+
+.main-results-msg h4,
+.main-results-msg p{
+  color: red;
+  padding: 7px;
+}
+
+.recent-scan{
+ padding: 2px;
+}
+.recent-scan h3{
+  color: yellow;
+}
